@@ -7,6 +7,41 @@ npm consists of 3 parts
 
 # NPM Commands
 
-`npm install <package-name>` <br/>
+
+`npm help npm` <br>
+Opens npm help file in a browser
+
+`npm init` <br>
+Creates package.json file with user prompted inputs. A utility that walk you through creation package.json file
+
+`npm -l` <br>
+Displays usage info for all commands
+
+
+`npm <command-name> -h` <br>
+Provides help about specific command
+
+`npm install` <br>
+Installs all dependencies in the project
+
+`npm start` <br>
+Starts a package
+
+`npm stop` <br> 
+Stops a package
+
+`npm run <command>` <br>
+Runs arbitrary package script
+
+`npm install <package-name>` <br>
 Downloads and saves a specific library (e.g., npm install lodash) to your current project
+
+
+npm install dotnet
+Installs dotnet
+
+npm install lodash
+Installs lodash
+
+
 
