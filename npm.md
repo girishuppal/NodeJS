@@ -36,12 +36,16 @@ Runs arbitrary package script
 `npm install <package-name>` <br>
 Downloads and saves a specific library (e.g., npm install lodash) to your current project
 
+npm audit
+Checks your packages against known security vulnerabilities
 
 npm install dotnet
 Installs dotnet
 
 npm install lodash
 Installs lodash
+
+
 
 
 
