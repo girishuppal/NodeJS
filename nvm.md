@@ -3,21 +3,12 @@ NVM (Node Version Manager) is a command-line tool that lets you install, manage,
 
 # NVM Commands
 
----
 `node --version` <br/>
 Get node version
 
 ---
 `nvm`<br/>
 Displays node version manager number
-
----
-`nvm install 26`<br/>
-Install latest node version manager from repository
-
----
-`nvm install latest`<br/>
-Install node js version 26
 
 ---
 `nvm install --lts`<br/>
@@ -38,4 +29,7 @@ Enable node.js version management
 
 ---
 `nvm install latest`<br/>
-Downloads and install the latest node version
+Downloads and install the latest node version from repository
+
+`nvm install 26`<br/>
+Install node js version 26
